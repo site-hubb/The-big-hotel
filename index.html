@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Big Hotel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;scroll-behavior:smooth;}
+
+body{background:#0f172a;color:white;}
+
+/* HERO */
+.hero{
+height:100vh;
+background:url('https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+display:flex;align-items:center;justify-content:center;text-align:center;
+position:relative;
+}
+
+.hero::after{
+content:'';
+position:absolute;
+top:0;left:0;
+width:100%;height:100%;
+background:rgba(0,0,0,0.6);
+}
+
+.hero-content{position:relative;z-index:1;}
+
+.hero h1{font-size:55px;color:#ffd700;}
+
+.hero p{margin:10px 0;font-size:18px;}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+margin:10px;
+background:#ffd700;
+color:black;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* SECTIONS */
+section{padding:70px 10%;}
+
+h2{text-align:center;color:#ffd700;margin-bottom:40px;}
+
+/* ABOUT */
+.about{
+display:flex;gap:30px;flex-wrap:wrap;align-items:center;
+}
+
+.about img{
+width:100%;max-width:450px;border-radius:15px;
+}
+
+/* ROOMS */
+.rooms{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.room-card{
+background:#1e293b;
+padding:15px;
+border-radius:15px;
+}
+
+.room-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* FACILITIES */
+.facilities{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:15px;
+text-align:center;
+}
+
+.facility{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+}
+
+/* GALLERY */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:10px;
+}
+
+.gallery img{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* CONTACT */
+.contact form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+input,textarea{
+padding:10px;
+border-radius:5px;
+border:none;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:#0b1220;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25d366;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:20px;
+text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+<div class="hero-content">
+<h1>The Big Hotel</h1>
+<p>Experience Comfort, Luxury & Peace in One Place</p>
+<a href="#rooms" class="btn">Book Now</a>
+<a href="#rooms" class="btn">View Rooms</a>
+</div>
+</div>
+
+<!-- ABOUT -->
+<section>
+<h2>About Us</h2>
+<div class="about">
+<img src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?auto=compress&cs=tinysrgb&w=1600">
+<p>The Big Hotel offers a premium stay experience with luxury rooms, excellent service, and peaceful environment. Perfect for families, couples, and business travelers.</p>
+</div>
+</section>
+
+<!-- ROOMS -->
+<section id="rooms">
+<h2>Rooms</h2>
+<div class="rooms">
+
+<div class="room-card">
+<img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=1600">
+<h3>Deluxe Room</h3>
+<p>₹2500/night</p>
+<a class="btn" href="#">Book Now</a>
+</div>
+
+<div class="room-card">
+<img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=1600">
+<h3>Luxury Suite</h3>
+<p>₹5000/night</p>
+<a class="btn" href="#">Book Now</a>
+</div>
+
+<div class="room-card">
+<img src="https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=1600">
+<h3>Family Room</h3>
+<p>₹3500/night</p>
+<a class="btn" href="#">Book Now</a>
+</div>
+
+</div>
+</section>
+
+<!-- FACILITIES -->
+<section>
+<h2>Facilities</h2>
+<div class="facilities">
+<div class="facility">Free WiFi</div>
+<div class="facility">AC Rooms</div>
+<div class="facility">Room Service</div>
+<div class="facility">Free Parking</div>
+<div class="facility">24/7 Reception</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section>
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://images.pexels.com/photos/189296/pexels-photo-189296.jpeg">
+<img src="https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg">
+<img src="https://images.pexels.com/photos/271639/pexels-photo-271639.jpeg">
+<img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg">
+</div>
+</section>
+
+<!-- CONTACT -->
+<section>
+<h2>Contact</h2>
+<div class="contact">
+<form>
+<input placeholder="Name">
+<input placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button class="btn">Send</button>
+</form>
+
+<p style="text-align:center;margin-top:20px;">
+📞 +91 1234567890 <br>
+📍 Delhi, India
+</p>
+</div>
+</section>
+
+<footer>
+© 2026 The Big Hotel
+</footer>
+
+<a class="whatsapp" href="https://wa.me/911234567890">💬</a>
+
+</body>
+</html>
